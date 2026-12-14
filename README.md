@@ -359,6 +359,3 @@ physical experiment.
 
 **Jinay Shah · Maahi Patel · Ghazal Naeimi**  
 Rice University · Computer System Architecture
-
-ChatGPT/Codex supported code and documentation development; the experiment
-readings come from actual runs and their retained telemetry.
