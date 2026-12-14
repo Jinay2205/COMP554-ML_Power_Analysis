@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-labelledby="title desc">
+<title id="title">ML Power Analysis on Apple M5</title>
+<desc id="desc">An experiment on model width, batch size and estimated training energy. Eighteen configurations, fifty-four seed blocks, and 2,986 repeated jobs.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10243b"/><stop offset="1" stop-color="#102f3b"/></linearGradient></defs>
+<rect width="1280" height="430" rx="22" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="48" y="54" fill="#6bdbce" font-size="15" font-weight="700" letter-spacing="3">ML POWER ANALYSIS</text>
+<text x="48" y="117" fill="#ffffff" font-size="43" font-weight="700">Train faster.</text>
+<text x="48" y="170" fill="#ffffff" font-size="43" font-weight="700">Measure what it costs.</text>
+<text x="48" y="214" fill="#c6d7df" font-size="19">Model width × batch size on Apple M5</text>
+<text x="48" y="245" fill="#92aebb" font-size="16">MNIST + Fashion-MNIST · FP32 · PyTorch MPS</text>
+<rect x="720" y="32" width="518" height="265" rx="15" fill="#17394a" stroke="#345668"/>
+<text x="746" y="65" fill="#c6d7df" font-size="13" font-weight="700" letter-spacing="1.5">CONTROLLED MLP EXPERIMENT</text>
+<line x1="770" y1="124" x2="910" y2="107" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="770" y1="124" x2="910" y2="141" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="770" y1="124" x2="910" y2="175" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="770" y1="124" x2="910" y2="209" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="770" y1="158" x2="910" y2="107" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="770" y1="158" x2="910" y2="141" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="770" y1="158" x2="910" y2="175" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="770" y1="158" x2="910" y2="209" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="770" y1="192" x2="910" y2="107" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="770" y1="192" x2="910" y2="141" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="770" y1="192" x2="910" y2="175" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="770" y1="192" x2="910" y2="209" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="107" x2="1040" y2="107" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="107" x2="1040" y2="141" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="107" x2="1040" y2="175" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="107" x2="1040" y2="209" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="141" x2="1040" y2="107" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="141" x2="1040" y2="141" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="141" x2="1040" y2="175" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="141" x2="1040" y2="209" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="175" x2="1040" y2="107" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="175" x2="1040" y2="141" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="175" x2="1040" y2="175" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="175" x2="1040" y2="209" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="209" x2="1040" y2="107" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="209" x2="1040" y2="141" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="209" x2="1040" y2="175" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="910" y1="209" x2="1040" y2="209" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="107" x2="1170" y2="124" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="107" x2="1170" y2="158" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="107" x2="1170" y2="192" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="141" x2="1170" y2="124" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="141" x2="1170" y2="158" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="141" x2="1170" y2="192" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="175" x2="1170" y2="124" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="175" x2="1170" y2="158" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="175" x2="1170" y2="192" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="209" x2="1170" y2="124" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="209" x2="1170" y2="158" stroke="#53818c" stroke-opacity="0.5"/>
+<line x1="1040" y1="209" x2="1170" y2="192" stroke="#53818c" stroke-opacity="0.5"/>
+<circle cx="770" cy="124" r="8" fill="#d9e7ee"/>
+<circle cx="770" cy="158" r="8" fill="#d9e7ee"/>
+<circle cx="770" cy="192" r="8" fill="#d9e7ee"/>
+<text x="770" y="244" text-anchor="middle" fill="#b9d0da" font-size="14">784 inputs</text>
+<circle cx="910" cy="107" r="8" fill="#6bdbce"/>
+<circle cx="910" cy="141" r="8" fill="#6bdbce"/>
+<circle cx="910" cy="175" r="8" fill="#6bdbce"/>
+<circle cx="910" cy="209" r="8" fill="#6bdbce"/>
+<text x="910" y="244" text-anchor="middle" fill="#b9d0da" font-size="14">h</text>
+<circle cx="1040" cy="107" r="8" fill="#6bdbce"/>
+<circle cx="1040" cy="141" r="8" fill="#6bdbce"/>
+<circle cx="1040" cy="175" r="8" fill="#6bdbce"/>
+<circle cx="1040" cy="209" r="8" fill="#6bdbce"/>
+<text x="1040" y="244" text-anchor="middle" fill="#b9d0da" font-size="14">h</text>
+<circle cx="1170" cy="124" r="8" fill="#d9e7ee"/>
+<circle cx="1170" cy="158" r="8" fill="#d9e7ee"/>
+<circle cx="1170" cy="192" r="8" fill="#d9e7ee"/>
+<text x="1170" y="244" text-anchor="middle" fill="#b9d0da" font-size="14">10 classes</text>
+<text x="979" y="276" text-anchor="middle" fill="#6bdbce" font-size="14">h ∈ {128, 512, 2048} · batch ∈ {32, 128, 512}</text>
+<rect x="48" y="318" width="350" height="76" rx="10" fill="#17394a" stroke="#345668"/><text x="68" y="353" fill="#ffffff" font-size="27" font-weight="700">18</text><text x="68" y="378" fill="#b9d0da" font-size="14">configurations across two tasks</text>
+<rect x="445" y="318" width="350" height="76" rx="10" fill="#17394a" stroke="#345668"/><text x="465" y="353" fill="#ffffff" font-size="27" font-weight="700">54</text><text x="465" y="378" fill="#b9d0da" font-size="14">seed/configuration blocks</text>
+<rect x="842" y="318" width="350" height="76" rx="10" fill="#17394a" stroke="#345668"/><text x="862" y="353" fill="#ffffff" font-size="27" font-weight="700">2,986</text><text x="862" y="378" fill="#b9d0da" font-size="14">repeated complete training jobs</text>
+</g></svg>

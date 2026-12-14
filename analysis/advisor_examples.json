@@ -1,0 +1,78 @@
+[
+  {
+    "dataset": "mnist",
+    "validation_target": 0.95,
+    "fixed_width": null,
+    "median_time_budget_s": null,
+    "measurement": "M5 macOS estimated system CPU+GPU energy per recurring job; three seed blocks",
+    "status": "supported_lookup",
+    "width": 128,
+    "batch_size": 512,
+    "median_energy_j": 1.928662204190779,
+    "energy_range_j": [
+      1.9231768193388472,
+      1.957584376421698
+    ],
+    "median_block_s_per_job": 0.20726626924849276,
+    "seed_blocks": 3
+  },
+  {
+    "dataset": "mnist",
+    "validation_target": 0.95,
+    "fixed_width": 512,
+    "median_time_budget_s": null,
+    "measurement": "M5 macOS estimated system CPU+GPU energy per recurring job; three seed blocks",
+    "status": "supported_lookup",
+    "width": 512,
+    "batch_size": 128,
+    "median_energy_j": 3.032054930157891,
+    "energy_range_j": [
+      3.00799225669609,
+      3.0545307339645937
+    ],
+    "median_block_s_per_job": 0.3461527284475622,
+    "seed_blocks": 3
+  },
+  {
+    "dataset": "mnist",
+    "validation_target": 0.95,
+    "fixed_width": 512,
+    "median_time_budget_s": 0.3,
+    "measurement": "M5 macOS estimated system CPU+GPU energy per recurring job; three seed blocks",
+    "status": "supported_lookup",
+    "width": 512,
+    "batch_size": 512,
+    "median_energy_j": 3.4199444265107117,
+    "energy_range_j": [
+      3.4081144129516194,
+      3.425557801432988
+    ],
+    "median_block_s_per_job": 0.26988117783080917,
+    "seed_blocks": 3
+  },
+  {
+    "dataset": "mnist",
+    "validation_target": 0.95,
+    "fixed_width": null,
+    "median_time_budget_s": 0.2,
+    "measurement": "M5 macOS estimated system CPU+GPU energy per recurring job; three seed blocks",
+    "status": "no_supported_recommendation"
+  },
+  {
+    "dataset": "fashion_mnist",
+    "validation_target": 0.85,
+    "fixed_width": null,
+    "median_time_budget_s": null,
+    "measurement": "M5 macOS estimated system CPU+GPU energy per recurring job; three seed blocks",
+    "status": "supported_lookup",
+    "width": 128,
+    "batch_size": 512,
+    "median_energy_j": 1.9143058735792355,
+    "energy_range_j": [
+      1.910744308000893,
+      2.012444679715763
+    ],
+    "median_block_s_per_job": 0.20707632183450564,
+    "seed_blocks": 3
+  }
+]

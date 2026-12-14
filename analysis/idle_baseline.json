@@ -1,0 +1,26 @@
+{
+  "cpu_w": {
+    "energy_j": 15.77912496427901,
+    "coverage": 0.9994128744421555,
+    "sample_count": 40,
+    "average_w": 0.7893896987814951
+  },
+  "gpu_w": {
+    "energy_j": 0.0,
+    "coverage": 0.9994128744421555,
+    "sample_count": 40,
+    "average_w": 0.0
+  },
+  "cpu_gpu_w": {
+    "energy_j": 15.77912496427901,
+    "coverage": 0.9994128744421555,
+    "sample_count": 40,
+    "average_w": 0.7893896987814951
+  },
+  "combined_w": {
+    "energy_j": 15.77912496427901,
+    "coverage": 0.9994128744421555,
+    "sample_count": 40,
+    "average_w": 0.7893896987814951
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "audit_type": "post hoc CPU-only preprocessing audit",
+  "torch": "2.15.0",
+  "datasets": {
+    "mnist": {
+      "train_count": 55000,
+      "validation_count": 5000,
+      "training_subset_pixel_mean": 0.13063105940818787,
+      "training_subset_pixel_population_std": 0.3080812394618988,
+      "normalization_constants_used": [
+        0.1307,
+        0.3081
+      ],
+      "validation_class_counts": [
+        522,
+        561,
+        498,
+        511,
+        463,
+        476,
+        457,
+        540,
+        489,
+        483
+      ],
+      "split_indices_sha256": "9569e284ccc8042717eaf75c19da62c42b9fc02f33946a9f739bd4bd4a647623",
+      "raw_pixels_sha256": "741c988805d008ac6e4c904b69001ba184c24b2c540a4ef403f4c71b676cf757",
+      "raw_labels_sha256": "e474323ac02fc156161b0bbb1f8c9cfeb327a74bcd9f9680a8385269a24f566c"
+    },
+    "fashion_mnist": {
+      "train_count": 55000,
+      "validation_count": 5000,
+      "training_subset_pixel_mean": 0.2862091064453125,
+      "training_subset_pixel_population_std": 0.35312598943710327,
+      "normalization_constants_used": [
+        0.286,
+        0.353
+      ],
+      "validation_class_counts": [
+        509,
+        474,
+        476,
+        548,
+        496,
+        496,
+        520,
+        490,
+        511,
+        480
+      ],
+      "split_indices_sha256": "9569e284ccc8042717eaf75c19da62c42b9fc02f33946a9f739bd4bd4a647623",
+      "raw_pixels_sha256": "2e487a6c89124f78f2d7521542223cafe96f7123c3ca13d447772ac6ecbb3012",
+      "raw_labels_sha256": "e3245b63f7c40d1c8b652835f19744d970c1613b40ddac6bcfc87b9c46e16a0b"
+    }
+  }
+}

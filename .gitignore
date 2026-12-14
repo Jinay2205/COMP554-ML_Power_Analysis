@@ -1,0 +1,14 @@
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+# Downloaded datasets and future local training results
+training/datasets/
+training/results/
+# Analysis also creates vector figure exports; README uses the PNG versions.
+figures/*.pdf
+# The two original result ZIPs in data/ are intentionally versioned.
